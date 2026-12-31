@@ -1,0 +1,6 @@
+{
+  "name": "MC Mod Converter",
+  "description": "AI-powered Minecraft Java and Bedrock mod converter, repairer, analyzer, format converter, and version migrator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
