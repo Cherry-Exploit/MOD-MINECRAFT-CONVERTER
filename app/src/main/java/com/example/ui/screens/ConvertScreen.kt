@@ -29,9 +29,9 @@ import androidx.compose.material.icons.filled.Delete
 import androidx.compose.material.icons.filled.Description
 import androidx.compose.material.icons.filled.Download
 import androidx.compose.material.icons.filled.Error
+import androidx.compose.material.icons.automirrored.filled.InsertDriveFile
+import androidx.compose.material.icons.automirrored.filled.Launch
 import androidx.compose.material.icons.filled.FolderZip
-import androidx.compose.material.icons.filled.InsertDriveFile
-import androidx.compose.material.icons.filled.Launch
 import androidx.compose.material.icons.filled.PlayArrow
 import androidx.compose.material.icons.filled.Share
 import androidx.compose.material.icons.filled.Verified
@@ -187,7 +187,7 @@ fun ConvertScreen(
                                 verticalAlignment = Alignment.CenterVertically
                             ) {
                                 Icon(
-                                    imageVector = if (mod.isRejected) Icons.Filled.Error else Icons.Filled.InsertDriveFile,
+                                    imageVector = if (mod.isRejected) Icons.Filled.Error else Icons.AutoMirrored.Filled.InsertDriveFile,
                                     contentDescription = null,
                                     tint = if (mod.isRejected) CoralError else NeonEmerald,
                                     modifier = Modifier.size(22.dp)
@@ -711,7 +711,7 @@ fun ConvertScreen(
                                 shape = RoundedCornerShape(14.dp),
                                 colors = ButtonDefaults.buttonColors(containerColor = NeonEmerald, contentColor = ObsidianVoid)
                             ) {
-                                Icon(Icons.Filled.Launch, contentDescription = null, modifier = Modifier.size(18.dp))
+                                Icon(Icons.AutoMirrored.Filled.Launch, contentDescription = null, modifier = Modifier.size(18.dp))
                                 Spacer(modifier = Modifier.width(8.dp))
                                 Text("IMPORT TO MINECRAFT", style = MaterialTheme.typography.labelLarge)
                             }
